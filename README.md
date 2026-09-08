@@ -7,9 +7,11 @@ Huge thanks to Maple Wireless as they open-sourced such a good design.
 
 ![img_SwordAntennaClone_5G2_5G7_6G2](img_SwordAntennaClone_5G2_5G7_6G2.jpg)  
 
+Please read [Notes about original design](orig_5G2_notes/README.md) for why I made another tuning instead of using the zero at 5.9GHz in the original design.  
+
 ## Design Files
-`Gerber*.zip`: exported Gerber files  
-`ProDoc*.epro2`: Use 嘉立创EDA专业版 (EasyEDA PRO) to import it, then modify (**ONLY** use it when you need to bypass the free sample's similarity check in JLCPCB; **DO NOT TOUCH the copper & board outline**, just add some small silk on the edge)   
+`SwordAntennaClone*/Gerber*.zip`: exported Gerber files  
+`SwordAntennaClone*/ProDoc*.epro2`: Use 嘉立创EDA专业版 (EasyEDA PRO) to import it, then modify (**ONLY** use it when you need to bypass the free sample's similarity check in JLCPCB; **DO NOT TOUCH the copper & board outline**, just add some small silk on the edge)   
   
 `5G7` PCB Size: `12.0mm * 88.0mm * 1.0mm` (SMA not included)  
 `6G2` PCB Size: `12.0mm * 81.8mm * 1.0mm` (SMA not included) 
